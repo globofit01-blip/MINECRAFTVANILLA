@@ -1,0 +1,13 @@
+{
+  "itemGroup.vanillaevolution": "Example Mod Tab",
+  "block.vanillaevolution.example_block": "Example Block",
+  "item.vanillaevolution.example_item": "Example Item",
+
+  "vanillaevolution.configuration.title": "Vanilla Evolution Configs",
+  "vanillaevolution.configuration.section.vanillaevolution.common.toml": "Vanilla Evolution Configs",
+  "vanillaevolution.configuration.section.vanillaevolution.common.toml.title": "Vanilla Evolution Configs",
+  "vanillaevolution.configuration.items": "Item List",
+  "vanillaevolution.configuration.logDirtBlock": "Log Dirt Block",
+  "vanillaevolution.configuration.magicNumberIntroduction": "Magic Number Text",
+  "vanillaevolution.configuration.magicNumber": "Magic Number"
+}
