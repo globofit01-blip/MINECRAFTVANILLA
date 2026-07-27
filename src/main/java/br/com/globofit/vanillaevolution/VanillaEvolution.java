@@ -5,7 +5,6 @@ import com.mojang.logging.LogUtils;
 import net.neoforged.bus.api.IEventBus;
 import net.neoforged.fml.ModContainer;
 import net.neoforged.fml.common.Mod;
-import net.neoforged.fml.config.ModConfig;
 import org.slf4j.Logger;
 
 @Mod(VanillaEvolution.MODID)
@@ -14,18 +13,15 @@ public class VanillaEvolution {
     public static final String MODID = "vanillaevolution";
     public static final Logger LOGGER = LogUtils.getLogger();
 
-    public VanillaEvolution(IEventBus eventBus, ModContainer modContainer) {
+    public VanillaEvolution(IEventBus eventBus, ModContainer container) {
 
-        LOGGER.info("========================================");
-        LOGGER.info("Carregando Vanilla Evolution...");
-        LOGGER.info("========================================");
+        LOGGER.info("======================================");
+        LOGGER.info("Inicializando Vanilla Evolution...");
+        LOGGER.info("Versão: 0.1.0-alpha");
+        LOGGER.info("======================================");
 
-        // Inicializa todos os módulos do mod
-        Modulos.inicializar(LOGGER);
+        Modulos.registrar(eventBus);
 
-        // Arquivo de configuração
-        modContainer.registerConfig(ModConfig.Type.COMMON, Config.SPEC);
-
-        LOGGER.info("Vanilla Evolution iniciado com sucesso!");
+        LOGGER.info("Vanilla Evolution iniciado com sucesso.");
     }
 }
