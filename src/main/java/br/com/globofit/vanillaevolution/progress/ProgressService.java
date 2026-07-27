@@ -1,5 +1,6 @@
 package br.com.globofit.vanillaevolution.progress;
 
+import br.com.globofit.vanillaevolution.progress.skill.SkillCalculator;
 import net.minecraft.network.chat.Component;
 import net.minecraft.server.level.ServerPlayer;
 
@@ -22,9 +23,19 @@ public final class ProgressService {
 
             progresso.setNivelMadeireiro(novoNivel);
 
-            player.sendSystemMessage(
-                    Component.literal("§6🌳 Madeireiro nível " + novoNivel + " alcançado!")
-            );
+
         }
+
+        // DEBUG (temporário)
+        player.sendSystemMessage(
+                Component.literal(
+                        "§7[DEBUG] Árvores: "
+                                + progresso.getArvoresCortadas()
+                                + " | Troncos: "
+                                + progresso.getTroncosQuebrados()
+                                + " | Nível: "
+                                + progresso.getNivelMadeireiro()
+                )
+        );
     }
 }
